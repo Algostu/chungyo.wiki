@@ -1,5 +1,3 @@
-Welcome to the pose-difference wiki!
-
 ## Development Rules
 1) **How to Commit to Main Repository**
     * **push to repo**  
